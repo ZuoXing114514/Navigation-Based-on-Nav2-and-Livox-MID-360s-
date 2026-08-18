@@ -1,0 +1,26 @@
+tarkbot_robot_node:
+  ros__parameters:
+    # 机器人类型（必填！）
+    robot_type: "fwd"          # 改成你的实际车型
+    #robot frame
+    base_frame: base_footprint    
+    odom_frame: odom         
+    imu_frame:  imu_link      
+
+    #pub topic
+    odom_topic: odom
+    imu_topic: imu
+    battery_topic: bat_vol
+
+    #sub topic
+    cmd_vel_topic: cmd_vel
+    
+    #config param
+    robot_port: /dev/ttyACM0
+
+    pub_odom_tf: true
+    
+    akm_servo_offset: 0 
+
+
+

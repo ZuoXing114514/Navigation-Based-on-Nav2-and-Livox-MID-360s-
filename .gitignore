@@ -1,0 +1,34 @@
+# ROS 编译产物
+build/
+devel/
+install/
+log/
+*.pyc
+__pycache__/
+
+# 第三方库（不上传）
+src/FAST_LIO_ROS2/
+src/livox_ros_driver2/
+src/cartographer_ros/
+src/m-explore-ros2/
+src/pcd2pgm/
+src/pointcloud_filter/
+src/pointcloud_to_grid/
+src/src/
+
+# 大文件/压缩包
+*.zip
+*.bag
+*.pcd
+*.ply
+
+# 编译临时文件
+*.o
+*.so
+*.a
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
